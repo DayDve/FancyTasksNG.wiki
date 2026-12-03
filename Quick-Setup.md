@@ -1,4 +1,4 @@
-[![English](https://img.shields.io/badge/lang-English-blue)](Quick-Setup) [![Русский](https://img.shields.io/badge/lang-Русский-lightgrey)](Быстрая-настройка)
+[![English](https://img.shields.io/badge/lang-English-blue)](Quick-Setup) [![Русский](https://img.shields.io/badge/lang-Русский-lightgrey)](Quick-Setup-ru)
 
 # Quick Setup
 
